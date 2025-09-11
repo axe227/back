@@ -13,7 +13,7 @@ class CreatUser extends Controller
         $request->validate([
             'name'     => 'required|string|max:255',
             'email'    => 'required|string|email|unique:admins,email',
-            'password' => 'required|string|min:6',
+            'password' => 'required|string|min:4',
             'role'     => 'nullable|string'
         ]);
 
